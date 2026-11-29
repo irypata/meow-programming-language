@@ -1,6 +1,7 @@
 # Meow
 
-A small cat-themed programming language. Files end in `.meow`.
+THE BEST PROGRAMMING LANGUAGE
+CEL MAI BUN LIMBAJ THE PROGRAMARE
 
 ## Build and run
 
@@ -9,7 +10,7 @@ A small cat-themed programming language. Files end in `.meow`.
     ./meow                 # start the REPL (type yeet to leave)
 
 ## Cheat sheet
-
+    
     // comments start with two slashes
 
     nap x = 5                  variable
