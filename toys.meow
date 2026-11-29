@@ -1,0 +1,23 @@
+// comment
+sheba Cat:
+    nap name = "Roger"
+
+roger add(a, b):
+    purr a + b
+
+sigma Whiskers:
+    whiskas toys = ["ball", "mouse", "laser"]
+    purina stock = ("ball": 2)
+    nap total = add(2, 3)
+
+    rizz toy in toys:
+        mew toy
+
+    alpha total > 4:
+        mew "big pile" 
+    beta:
+        mew "tiny pile"
+
+    tung total > 0:
+        total = total - 1
+    mew "total is now", total
