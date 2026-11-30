@@ -18,4 +18,9 @@ alpha x > 3:
     mew "big"
 beta:
     mew "small"
+
+while:
+    tung x > 2:
+        mew x
+        x--
 ```
