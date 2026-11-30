@@ -20,7 +20,7 @@ beta:
     mew "small"
 
 while:
-    tung x > 2:
-        mew x
-        x--
+tung x > 2:
+    mew x
+    x--
 ```
